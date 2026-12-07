@@ -1,0 +1,230 @@
+ #EXTM3U
+#--- سور القرآن عدد السور 114 عماد المنصري---
+#EXTINF:-1 m="1" surah-name="الفاتحة" type="مكية" ayat-count="7" page="1" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", الفاتحة
+https://listen.ourquraan.com/Emad-Almansary/001.mp3
+#EXTINF:-1 m="2" surah-name="البقرة" type="مدنية" ayat-count="286" page="2" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", البقرة
+https://listen.ourquraan.com/Emad-Almansary/002.mp3
+#EXTINF:-1 m="3" surah-name="آل عمران" type="مدنية" ayat-count="200" page="50" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", آل عمران
+https://listen.ourquraan.com/Emad-Almansary/003.mp3
+#EXTINF:-1 m="4" surah-name="النساء" type="مدنية" ayat-count="176" page="77" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", النساء
+https://listen.ourquraan.com/Emad-Almansary/004.mp3
+#EXTINF:-1 m="5" surah-name="المائدة" type="مدنية" ayat-count="120" page="106" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", المائدة
+https://listen.ourquraan.com/Emad-Almansary/005.mp3
+#EXTINF:-1 m="6" surah-name="الأنعام" type="مكية" ayat-count="165" page="128" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", الأنعام
+https://listen.ourquraan.com/Emad-Almansary/006.mp3
+#EXTINF:-1 m="7" surah-name="الأعراف" type="مكية" ayat-count="206" page="151" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", الأعراف
+https://listen.ourquraan.com/Emad-Almansary/007.mp3
+#EXTINF:-1 m="8" surah-name="الأنفال" type="مدنية" ayat-count="75" page="177" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", الأنفال
+https://listen.ourquraan.com/Emad-Almansary/008.mp3
+#EXTINF:-1 m="9" surah-name="التوبة" type="مدنية" ayat-count="129" page="187" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", التوبة
+https://listen.ourquraan.com/Emad-Almansary/009.mp3
+#EXTINF:-1 m="10" surah-name="يونس" type="مكية" ayat-count="109" page="208" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", يونس
+https://listen.ourquraan.com/Emad-Almansary/010.mp3
+#EXTINF:-1 m="11" surah-name="هود" type="مكية" ayat-count="123" page="221" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", هود
+https://listen.ourquraan.com/Emad-Almansary/011.mp3
+#EXTINF:-1 m="12" surah-name="يوسف" type="مكية" ayat-count="111" page="235" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", يوسف
+https://listen.ourquraan.com/Emad-Almansary/012.mp3
+#EXTINF:-1 m="13" surah-name="الرعد" type="مدنية" ayat-count="43" page="249" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", الرعد
+https://listen.ourquraan.com/Emad-Almansary/013.mp3
+#EXTINF:-1 m="14" surah-name="إبراهيم" type="مكية" ayat-count="52" page="255" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", إبراهيم
+https://listen.ourquraan.com/Emad-Almansary/014.mp3
+#EXTINF:-1 m="15" surah-name="الحجر" type="مكية" ayat-count="99" page="262" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", الحجر
+https://listen.ourquraan.com/Emad-Almansary/015.mp3
+#EXTINF:-1 m="16" surah-name="النحل" type="مكية" ayat-count="128" page="267" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", النحل
+https://listen.ourquraan.com/Emad-Almansary/016.mp3
+#EXTINF:-1 m="17" surah-name="الإسراء" type="مكية" ayat-count="111" page="282" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", الإسراء
+https://listen.ourquraan.com/Emad-Almansary/017.mp3
+#EXTINF:-1 m="18" surah-name="الكهف" type="مكية" ayat-count="110" page="293" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", الكهف
+https://listen.ourquraan.com/Emad-Almansary/018.mp3
+#EXTINF:-1 m="19" surah-name="مريم" type="مكية" ayat-count="98" page="305" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", مريم
+https://listen.ourquraan.com/Emad-Almansary/019.mp3
+#EXTINF:-1 m="20" surah-name="طه" type="مكية" ayat-count="135" page="312" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", طه
+https://listen.ourquraan.com/Emad-Almansary/020.mp3
+#EXTINF:-1 m="21" surah-name="الأنبياء" type="مكية" ayat-count="112" page="322" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", الأنبياء
+https://listen.ourquraan.com/Emad-Almansary/021.mp3
+#EXTINF:-1 m="22" surah-name="الحج" type="مدنية" ayat-count="78" page="332" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", الحج
+https://listen.ourquraan.com/Emad-Almansary/022.mp3
+#EXTINF:-1 m="23" surah-name="المؤمنون" type="مكية" ayat-count="118" page="342" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", المؤمنون
+https://listen.ourquraan.com/Emad-Almansary/023.mp3
+#EXTINF:-1 m="24" surah-name="النور" type="مدنية" ayat-count="64" page="350" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", النور
+https://listen.ourquraan.com/Emad-Almansary/024.mp3
+#EXTINF:-1 m="25" surah-name="الفرقان" type="مكية" ayat-count="77" page="359" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", الفرقان
+https://listen.ourquraan.com/Emad-Almansary/025.mp3
+#EXTINF:-1 m="26" surah-name="الشعراء" type="مكية" ayat-count="227" page="367" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", الشعراء
+https://listen.ourquraan.com/Emad-Almansary/026.mp3
+#EXTINF:-1 m="27" surah-name="النمل" type="مكية" ayat-count="93" page="377" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", النمل
+https://listen.ourquraan.com/Emad-Almansary/027.mp3
+#EXTINF:-1 m="28" surah-name="القصص" type="مكية" ayat-count="88" page="385" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", القصص
+https://listen.ourquraan.com/Emad-Almansary/028.mp3
+#EXTINF:-1 m="29" surah-name="العنكبوت" type="مكية" ayat-count="69" page="396" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", العنكبوت
+https://listen.ourquraan.com/Emad-Almansary/029.mp3
+#EXTINF:-1 m="30" surah-name="الروم" type="مكية" ayat-count="60" page="404" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", الروم
+https://listen.ourquraan.com/Emad-Almansary/030.mp3
+#EXTINF:-1 m="31" surah-name="لقمان" type="مكية" ayat-count="34" page="411" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", لقمان
+https://listen.ourquraan.com/Emad-Almansary/031.mp3
+#EXTINF:-1 m="32" surah-name="السجدة" type="مكية" ayat-count="30" page="415" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", السجدة
+https://listen.ourquraan.com/Emad-Almansary/032.mp3
+#EXTINF:-1 m="33" surah-name="الأحزاب" type="مدنية" ayat-count="73" page="418" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", الأحزاب
+https://listen.ourquraan.com/Emad-Almansary/033.mp3
+#EXTINF:-1 m="34" surah-name="سبأ" type="مكية" ayat-count="54" page="428" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", سبأ
+https://listen.ourquraan.com/Emad-Almansary/034.mp3
+#EXTINF:-1 m="35" surah-name="فاطر" type="مكية" ayat-count="45" page="434" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", فاطر
+https://listen.ourquraan.com/Emad-Almansary/035.mp3
+#EXTINF:-1 m="36" surah-name="يس" type="مكية" ayat-count="83" page="440" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", يس
+https://listen.ourquraan.com/Emad-Almansary/036.mp3
+#EXTINF:-1 m="37" surah-name="الصافات" type="مكية" ayat-count="182" page="446" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", الصافات
+https://listen.ourquraan.com/Emad-Almansary/037.mp3
+#EXTINF:-1 m="38" surah-name="ص" type="مكية" ayat-count="88" page="453" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", ص
+https://listen.ourquraan.com/Emad-Almansary/038.mp3
+#EXTINF:-1 m="39" surah-name="الزمر" type="مكية" ayat-count="75" page="458" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", الزمر
+https://listen.ourquraan.com/Emad-Almansary/039.mp3
+#EXTINF:-1 m="40" surah-name="غافر" type="مكية" ayat-count="85" page="467" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", غافر
+https://listen.ourquraan.com/Emad-Almansary/040.mp3
+#EXTINF:-1 m="41" surah-name="فصلت" type="مكية" ayat-count="54" page="477" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", فصلت
+https://listen.ourquraan.com/Emad-Almansary/041.mp3
+#EXTINF:-1 m="42" surah-name="الشورى" type="مكية" ayat-count="53" page="483" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", الشورى
+https://listen.ourquraan.com/Emad-Almansary/042.mp3
+#EXTINF:-1 m="43" surah-name="الزخرف" type="مكية" ayat-count="89" page="489" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", الزخرف
+https://listen.ourquraan.com/Emad-Almansary/043.mp3
+#EXTINF:-1 m="44" surah-name="الدخان" type="مكية" ayat-count="59" page="496" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", الدخان
+https://listen.ourquraan.com/Emad-Almansary/044.mp3
+#EXTINF:-1 m="45" surah-name="الجاثية" type="مكية" ayat-count="37" page="499" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", الجاثية
+https://listen.ourquraan.com/Emad-Almansary/045.mp3
+#EXTINF:-1 m="46" surah-name="الأحقاف" type="مكية" ayat-count="35" page="502" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", الأحقاف
+https://listen.ourquraan.com/Emad-Almansary/046.mp3
+#EXTINF:-1 m="47" surah-name="محمد" type="مدنية" ayat-count="38" page="507" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", محمد
+https://listen.ourquraan.com/Emad-Almansary/047.mp3
+#EXTINF:-1 m="48" surah-name="الفتح" type="مدنية" ayat-count="29" page="511" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", الفتح
+https://listen.ourquraan.com/Emad-Almansary/048.mp3
+#EXTINF:-1 m="49" surah-name="الحجرات" type="مدنية" ayat-count="18" page="515" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", الحجرات
+https://listen.ourquraan.com/Emad-Almansary/049.mp3
+#EXTINF:-1 m="50" surah-name="ق" type="مكية" ayat-count="45" page="518" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", ق
+https://listen.ourquraan.com/Emad-Almansary/050.mp3
+#EXTINF:-1 m="51" surah-name="الذاريات" type="مكية" ayat-count="60" page="520" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", الذاريات
+https://listen.ourquraan.com/Emad-Almansary/051.mp3
+#EXTINF:-1 m="52" surah-name="الطور" type="مكية" ayat-count="49" page="523" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", الطور
+https://listen.ourquraan.com/Emad-Almansary/052.mp3
+#EXTINF:-1 m="53" surah-name="النجم" type="مكية" ayat-count="62" page="526" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", النجم
+https://listen.ourquraan.com/Emad-Almansary/053.mp3
+#EXTINF:-1 m="54" surah-name="القمر" type="مكية" ayat-count="55" page="528" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", القمر
+https://listen.ourquraan.com/Emad-Almansary/054.mp3
+#EXTINF:-1 m="55" surah-name="الرحمن" type="مدنية" ayat-count="78" page="531" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", الرحمن
+https://listen.ourquraan.com/Emad-Almansary/055.mp3
+#EXTINF:-1 m="56" surah-name="الواقعة" type="مكية" ayat-count="96" page="534" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", الواقعة
+https://listen.ourquraan.com/Emad-Almansary/056.mp3
+#EXTINF:-1 m="57" surah-name="الحديد" type="مدنية" ayat-count="29" page="537" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", الحديد
+https://listen.ourquraan.com/Emad-Almansary/057.mp3
+#EXTINF:-1 m="58" surah-name="المجادلة" type="مدنية" ayat-count="22" page="542" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", المجادلة
+https://listen.ourquraan.com/Emad-Almansary/058.mp3
+#EXTINF:-1 m="59" surah-name="الحشر" type="مدنية" ayat-count="24" page="545" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", الحشر
+https://listen.ourquraan.com/Emad-Almansary/059.mp3
+#EXTINF:-1 m="60" surah-name="الممتحنة" type="مدنية" ayat-count="13" page="549" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", الممتحنة
+https://listen.ourquraan.com/Emad-Almansary/060.mp3
+#EXTINF:-1 m="61" surah-name="الصف" type="مدنية" ayat-count="14" page="551" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", الصف
+https://listen.ourquraan.com/Emad-Almansary/061.mp3
+#EXTINF:-1 m="62" surah-name="الجمعة" type="مدنية" ayat-count="11" page="553" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", الجمعة
+https://listen.ourquraan.com/Emad-Almansary/062.mp3
+#EXTINF:-1 m="63" surah-name="المنافقون" type="مدنية" ayat-count="11" page="554" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", المنافقون
+https://listen.ourquraan.com/Emad-Almansary/063.mp3
+#EXTINF:-1 m="64" surah-name="التغابن" type="مدنية" ayat-count="18" page="556" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", التغابن
+https://listen.ourquraan.com/Emad-Almansary/064.mp3
+#EXTINF:-1 m="65" surah-name="الطلاق" type="مدنية" ayat-count="12" page="558" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", الطلاق
+https://listen.ourquraan.com/Emad-Almansary/065.mp3
+#EXTINF:-1 m="66" surah-name="التحريم" type="مدنية" ayat-count="12" page="560" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", التحريم
+https://listen.ourquraan.com/Emad-Almansary/066.mp3
+#EXTINF:-1 m="67" surah-name="الملك" type="مكية" ayat-count="30" page="562" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", الملك
+https://listen.ourquraan.com/Emad-Almansary/067.mp3
+#EXTINF:-1 m="68" surah-name="القلم" type="مكية" ayat-count="52" page="564" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", القلم
+https://listen.ourquraan.com/Emad-Almansary/068.mp3
+#EXTINF:-1 m="69" surah-name="الحاقة" type="مكية" ayat-count="52" page="566" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", الحاقة
+https://listen.ourquraan.com/Emad-Almansary/069.mp3
+#EXTINF:-1 m="70" surah-name="المعارج" type="مكية" ayat-count="44" page="568" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", المعارج
+https://listen.ourquraan.com/Emad-Almansary/070.mp3
+#EXTINF:-1 m="71" surah-name="نوح" type="مكية" ayat-count="28" page="570" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", نوح
+https://listen.ourquraan.com/Emad-Almansary/071.mp3
+#EXTINF:-1 m="72" surah-name="الجن" type="مكية" ayat-count="28" page="572" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", الجن
+https://listen.ourquraan.com/Emad-Almansary/072.mp3
+#EXTINF:-1 m="73" surah-name="المزمل" type="مكية" ayat-count="20" page="574" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", المزمل
+https://listen.ourquraan.com/Emad-Almansary/073.mp3
+#EXTINF:-1 m="74" surah-name="المدثر" type="مكية" ayat-count="56" page="575" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", المدثر
+https://listen.ourquraan.com/Emad-Almansary/074.mp3
+#EXTINF:-1 m="75" surah-name="القيامة" type="مكية" ayat-count="40" page="577" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", القيامة
+https://listen.ourquraan.com/Emad-Almansary/075.mp3
+#EXTINF:-1 m="76" surah-name="الإنسان" type="مدنية" ayat-count="31" page="578" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", الإنسان
+https://listen.ourquraan.com/Emad-Almansary/076.mp3
+#EXTINF:-1 m="77" surah-name="المرسلات" type="مكية" ayat-count="50" page="580" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", المرسلات
+https://listen.ourquraan.com/Emad-Almansary/077.mp3
+#EXTINF:-1 m="78" surah-name="النبأ" type="مكية" ayat-count="40" page="582" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", النبأ
+https://listen.ourquraan.com/Emad-Almansary/078.mp3
+#EXTINF:-1 m="79" surah-name="النازعات" type="مكية" ayat-count="46" page="583" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", النازعات
+https://listen.ourquraan.com/Emad-Almansary/079.mp3
+#EXTINF:-1 m="80" surah-name="عبس" type="مكية" ayat-count="42" page="585" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", عبس
+https://listen.ourquraan.com/Emad-Almansary/080.mp3
+#EXTINF:-1 m="81" surah-name="التكوير" type="مكية" ayat-count="29" page="586" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", التكوير
+https://listen.ourquraan.com/Emad-Almansary/081.mp3
+#EXTINF:-1 m="82" surah-name="الانفطار" type="مكية" ayat-count="19" page="587" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", الانفطار
+https://listen.ourquraan.com/Emad-Almansary/082.mp3
+#EXTINF:-1 m="83" surah-name="المطففين" type="مكية" ayat-count="36" page="587" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", المطففين
+https://listen.ourquraan.com/Emad-Almansary/083.mp3
+#EXTINF:-1 m="84" surah-name="الانشقاق" type="مكية" ayat-count="25" page="589" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", الانشقاق
+https://listen.ourquraan.com/Emad-Almansary/084.mp3
+#EXTINF:-1 m="85" surah-name="البروج" type="مكية" ayat-count="22" page="590" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", البروج
+https://listen.ourquraan.com/Emad-Almansary/085.mp3
+#EXTINF:-1 m="86" surah-name="الطارق" type="مكية" ayat-count="17" page="591" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", الطارق
+https://listen.ourquraan.com/Emad-Almansary/086.mp3
+#EXTINF:-1 m="87" surah-name="الأعلى" type="مكية" ayat-count="19" page="591" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", الأعلى
+https://listen.ourquraan.com/Emad-Almansary/087.mp3
+#EXTINF:-1 m="88" surah-name="الغاشية" type="مكية" ayat-count="26" page="592" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", الغاشية
+https://listen.ourquraan.com/Emad-Almansary/088.mp3
+#EXTINF:-1 m="89" surah-name="الفجر" type="مكية" ayat-count="30" page="593" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", الفجر
+https://listen.ourquraan.com/Emad-Almansary/089.mp3
+#EXTINF:-1 m="90" surah-name="البلد" type="مكية" ayat-count="20" page="594" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", البلد
+https://listen.ourquraan.com/Emad-Almansary/090.mp3
+#EXTINF:-1 m="91" surah-name="الشمس" type="مكية" ayat-count="15" page="595" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", الشمس
+https://listen.ourquraan.com/Emad-Almansary/091.mp3
+#EXTINF:-1 m="92" surah-name="الليل" type="مكية" ayat-count="21" page="595" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", الليل
+https://listen.ourquraan.com/Emad-Almansary/092.mp3
+#EXTINF:-1 m="93" surah-name="الضحى" type="مكية" ayat-count="11" page="596" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", الضحى
+https://listen.ourquraan.com/Emad-Almansary/093.mp3
+#EXTINF:-1 m="94" surah-name="الشرح" type="مكية" ayat-count="8" page="596" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", الشرح
+https://listen.ourquraan.com/Emad-Almansary/094.mp3
+#EXTINF:-1 m="95" surah-name="التين" type="مكية" ayat-count="8" page="597" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", التين
+https://listen.ourquraan.com/Emad-Almansary/095.mp3
+#EXTINF:-1 m="96" surah-name="العلق" type="مكية" ayat-count="19" page="597" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", العلق
+https://listen.ourquraan.com/Emad-Almansary/096.mp3
+#EXTINF:-1 m="97" surah-name="القدر" type="مكية" ayat-count="5" page="598" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", القدر
+https://listen.ourquraan.com/Emad-Almansary/097.mp3
+#EXTINF:-1 m="98" surah-name="البينة" type="مدنية" ayat-count="8" page="598" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", البينة
+https://listen.ourquraan.com/Emad-Almansary/098.mp3
+#EXTINF:-1 m="99" surah-name="الزلزلة" type="مدنية" ayat-count="8" page="599" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", الزلزلة
+https://listen.ourquraan.com/Emad-Almansary/099.mp3
+#EXTINF:-1 m="100" surah-name="العاديات" type="مكية" ayat-count="11" page="599" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", العاديات
+https://listen.ourquraan.com/Emad-Almansary/100.mp3
+#EXTINF:-1 m="101" surah-name="القارعة" type="مكية" ayat-count="11" page="600" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", القارعة
+https://listen.ourquraan.com/Emad-Almansary/101.mp3
+#EXTINF:-1 m="102" surah-name="التكاثر" type="مكية" ayat-count="8" page="600" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", التكاثر
+https://listen.ourquraan.com/Emad-Almansary/102.mp3
+#EXTINF:-1 m="103" surah-name="العصر" type="مكية" ayat-count="3" page="601" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", العصر
+https://listen.ourquraan.com/Emad-Almansary/103.mp3
+#EXTINF:-1 m="104" surah-name="الهمزة" type="مكية" ayat-count="9" page="601" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", الهمزة
+https://listen.ourquraan.com/Emad-Almansary/104.mp3
+#EXTINF:-1 m="105" surah-name="الفيل" type="مكية" ayat-count="5" page="601" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", الفيل
+https://listen.ourquraan.com/Emad-Almansary/105.mp3
+#EXTINF:-1 m="106" surah-name="قريش" type="مكية" ayat-count="4" page="602" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", قريش
+https://listen.ourquraan.com/Emad-Almansary/106.mp3
+#EXTINF:-1 m="107" surah-name="الماعون" type="مكية" ayat-count="7" page="602" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", الماعون
+https://listen.ourquraan.com/Emad-Almansary/107.mp3
+#EXTINF:-1 m="108" surah-name="الكوثر" type="مكية" ayat-count="3" page="602" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", الكوثر
+https://listen.ourquraan.com/Emad-Almansary/108.mp3
+#EXTINF:-1 m="109" surah-name="الكافرون" type="مكية" ayat-count="6" page="603" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", الكافرون
+https://listen.ourquraan.com/Emad-Almansary/109.mp3
+#EXTINF:-1 m="110" surah-name="النصر" type="مدنية" ayat-count="3" page="603" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", النصر
+https://listen.ourquraan.com/Emad-Almansary/110.mp3
+#EXTINF:-1 m="111" surah-name="المسد" type="مكية" ayat-count="5" page="603" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", المسد
+https://listen.ourquraan.com/Emad-Almansary/111.mp3
+#EXTINF:-1 m="112" surah-name="الإخلاص" type="مكية" ayat-count="4" page="604" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", الإخلاص
+https://listen.ourquraan.com/Emad-Almansary/112.mp3
+#EXTINF:-1 m="113" surah-name="الفلق" type="مكية" ayat-count="5" page="604" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", الفلق
+https://listen.ourquraan.com/Emad-Almansary/113.mp3
+#EXTINF:-1 m="114" surah-name="الناس" type="مكية" ayat-count="6" page="604" group-title="عماد المنصري" tvg-logo="https://i.pinimg.com/564x/15/6e/71/156e715b61839ba1bab1ff2753481c94.jpg", الناس
+https://listen.ourquraan.com/Emad-Almansary/114.mp3
