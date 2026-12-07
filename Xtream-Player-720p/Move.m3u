@@ -1,0 +1,6 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Channel 1" group-title="General", القناة الأولى
+https://c.mjh.nz/abc-me.m3u8
+
+#EXTINF:-1 tvg-name="Movie Sample" group-title="Movies", فيلم تجريبي
+https://site.word.tn/videos/legend-of-zorro/legend-of-zorro-1.mp4
