@@ -1,5 +1,6 @@
  #EXTM3U
 #--- سور القرآن عدد السور 114 الطبلاوي محمد---
+#---انشاء ملف من طرف جلايلي شيخ حمام بوحجر ولاية عين تموشنت---
 #EXTINF:-1 m="1" surah-name="الفاتحة" type="مكية" ayat-count="7" page="1" group-title="الطبلاوي محمد" tvg-logo="https://i.pinimg.com/564x/c8/6b/65/c86b65fc80ab66766a662f4c3a0a4a85.jpg", الفاتحة
 https://cdn.mp3quran.net/audio/muhammad-tablawi/r1/001.mp3
 #EXTINF:-1 m="2" surah-name="البقرة" type="مدنية" ayat-count="286" page="2" group-title="الطبلاوي محمد" tvg-logo="https://i.pinimg.com/564x/c8/6b/65/c86b65fc80ab66766a662f4c3a0a4a85.jpg", البقرة
