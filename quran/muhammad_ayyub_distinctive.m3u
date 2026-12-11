@@ -1,5 +1,6 @@
  #EXTM3U
 #--- سور القرآن عدد السور 114 محمد أيوب---
+#---انشاء ملف من طرف جلايلي شيخ حمام بوحجر ولاية عين تموشنت---
 #EXTINF:-1 m="1" surah-name="الفاتحة" type="مكية" ayat-count="7" page="1" group-title="محمد أيوب" tvg-logo="https://i.pinimg.com/564x/54/37/85/543785f830b99a296631ac2afdbe8f85.jpg", الفاتحة
 https://cdn.mp3quran.net/audio/muhammad-ayyub/r2/001.mp3
 #EXTINF:-1 m="2" surah-name="البقرة" type="مدنية" ayat-count="286" page="2" group-title="محمد أيوب" tvg-logo="https://i.pinimg.com/564x/54/37/85/543785f830b99a296631ac2afdbe8f85.jpg", البقرة
